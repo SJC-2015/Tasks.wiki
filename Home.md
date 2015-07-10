@@ -11,6 +11,7 @@
 
 ##### Domain Analysis and Specification
 
+  * [Software Development and Object Oriented Programming Paradigm](http://www.buyya.com/java/Chapter1.pdf)
   * [Typical Software Design Specification sections](https://github.com/SJC-2015/Tasks/wiki/Design-Specification)
 
 ##### Code Development & Best Practices
