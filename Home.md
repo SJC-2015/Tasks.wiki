@@ -13,6 +13,7 @@
 
   * [Software Development and Object Oriented Programming Paradigm](http://www.buyya.com/java/Chapter1.pdf)
   * [Typical Software Design Specification sections](https://github.com/SJC-2015/Tasks/wiki/Design-Specification)
+  * [Online Schema Editors (DB & UML)](https://github.com/SJC-2015/Tasks/wiki/Online-Schema-Editors)
 
 ##### Code Development & Best Practices
   * [Code Conventions for the Java Programming Language - PDF - old, but true](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
