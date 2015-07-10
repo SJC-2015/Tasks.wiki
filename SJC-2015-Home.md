@@ -44,4 +44,4 @@
 
 ##### Code Review
   * [Java Static Analysis and Code Quality Tools](https://github.com/SJC-2015/Tasks/wiki/Code-Quality-Tools)
-  * [Code Review Checklist](https://github.com/SJC-2015/Tasks/wiki/Code-Quality-Checklist)
+  * [Code Review Checklist](https://github.com/SJC-2015/Tasks/wiki/Code-Review-Checklist)
