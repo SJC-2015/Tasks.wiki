@@ -11,7 +11,7 @@
 
 ##### Domain Analysis and Specification
 
-  * [Typical Software Design Specification sections](https://github.com/SJC-2015/Tasks/wiki/Design-Specification-Sections)
+  * [Typical Software Design Specification sections](https://github.com/SJC-2015/Tasks/wiki/Design-Specification)
 
 ##### Code Development & Best Practices
   * [Code Conventions for the Java Programming Language - PDF - old, but true](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
