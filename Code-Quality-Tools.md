@@ -2,6 +2,7 @@
 
 An overview
 
+***
 ##### Tools suggested to use 
 
 * **Google CodePro Analytix** - https://developers.google.com/java-dev-tools/codepro/doc/
@@ -29,12 +30,9 @@ An overview
     * [Overview](https://www.checkmarx.com/technology/static-code-analysis-sca/)
 
 ***
+##### Free basic tools
 
-
-JCR - Java Code Reviewer - http://jcodereview.sourceforge.net/
-
-PMD - Source code analyzer- http://pmd.sourceforge.net/
-
-FindBugs - findbugs.sourceforge.net/
-
-Checkstyle - http://checkstyle.sourceforge.net/
+* **JCR** - Java Code Reviewer - http://jcodereview.sourceforge.net/
+* **PMD** - Source code analyzer - http://pmd.sourceforge.net/
+* **FindBugs** - http://findbugs.sourceforge.net/
+* **Checkstyle** - http://checkstyle.sourceforge.net/
