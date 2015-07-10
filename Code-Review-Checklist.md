@@ -4,7 +4,7 @@
 
 ##### Functionality
 
-* Functionality is implemented in a simple, maintainable, and reusable manner (OOP, SOLID, Low Coupling/High Cohesion, KISS, DRY).
+* Functionality is implemented in a simple, maintainable, and reusable way (OOP, SOLID, Low Coupling/High Cohesion, KISS, DRY).
 
 ##### Clean Code
 
