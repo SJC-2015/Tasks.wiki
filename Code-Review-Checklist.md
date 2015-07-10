@@ -48,7 +48,7 @@
 * Anemic Model is fine when it comes to web development.
 * Service layer must be based upon a set of interfaces.
 * Controllers should depend on Service Layer interfaces and Model classes/interfaces.
-* Simplify the DAO with Spring and Java Generics.
+* Simplify DAO with Spring and Java Generics.
 * Consider a template engine for view implementation.
 * Inject interfaces, not classes.
 * Avoid scriptlets in JSPs.
