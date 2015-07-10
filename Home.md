@@ -9,6 +9,10 @@
   * [Работа СТО (P3)](https://github.com/SJC-2015/Tasks/wiki/Project-3)
   * [Книжный (whatever) магазин (P4)](https://github.com/SJC-2015/Tasks/wiki/Project-4)
 
+##### Domain Analysis and Specification
+
+  * [Typical Software Design Specification sections](https://github.com/SJC-2015/Tasks/wiki/Specification-Sections)
+
 ##### Code Development & Best Practices
   * [Code Conventions for the Java Programming Language - PDF - old, but true](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
   * [Java Coding Style Guidelines 1](http://www.iwombat.com/standards/JavaStyleGuide.html)
