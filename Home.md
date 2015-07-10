@@ -9,11 +9,12 @@
   * [Работа СТО (P3)](https://github.com/SJC-2015/Tasks/wiki/Project-3)
   * [Книжный (whatever) магазин (P4)](https://github.com/SJC-2015/Tasks/wiki/Project-4)
 
-##### Code Development
+##### Code Development & Best Practices
   * [Code Conventions for the Java Programming Language - PDF - old, but true](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
   * [Java Coding Style Guidelines 1](http://www.iwombat.com/standards/JavaStyleGuide.html)
   * [Java Coding Style Guidelines 2 (86 rules to follow)](http://geosoft.no/development/javastyle.html)
-  * Useful Links (TBD)
+
+##### Useful Links / Documentation (TBD)
     * Object-Oriented Programming
     * Learning the Java Language: Language Basics
     * Learning the Java Language: Classes and Objects
