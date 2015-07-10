@@ -12,7 +12,7 @@
 ##### Code Development
   * [Code Conventions for the Java Programming Language - PDF - old, but true](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
   * [Java Coding Style Guidelines 1](http://www.iwombat.com/standards/JavaStyleGuide.html)
-  * [Java Coding Style Guidelines 2](http://geosoft.no/development/javastyle.html)
+  * [Java Coding Style Guidelines 2 (86 rules to follow)](http://geosoft.no/development/javastyle.html)
   * Useful Links (TBD)
     * Object-Oriented Programming
     * Learning the Java Language: Language Basics
