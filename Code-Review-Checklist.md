@@ -40,7 +40,7 @@
 * Don't return nulls. Use exceptions as opposed to return codes.
 * Release resources.
 
-##### Architecure- and third-party frameworks related
+##### Architecture- and third-party frameworks related
 
 * Use multi-tiered architecture.
 * Make use of MVC pattern properly.
