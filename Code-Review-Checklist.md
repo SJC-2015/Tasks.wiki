@@ -11,7 +11,7 @@
 * Use of descriptive and meaningful variable, method and class names as opposed to relying too much on comments. Pick one word per concept. Use Solution/Problem Domain Names.
 * Follow generally accepted code naming conventions and best practices.
 * Class and functions should be small and focus on doing one thing. No code duplications.
-* Functions should not take too many input parameters (up to 3 is fine, 4 is exceptional).
+* Methods should not take too many input parameters (up to 3 is fine, 4 is exceptional).
 * Declare the variables with the smallest possible scope. Minimize the scope of local variables.
 * Don’t preserve or create variables that you don’t use again.
 * One return per method body.
