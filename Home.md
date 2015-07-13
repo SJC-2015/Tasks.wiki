@@ -21,33 +21,34 @@
   * [Java Coding Style Guidelines 2 (86 rules to follow)](http://geosoft.no/development/javastyle.html)
 
 ##### Useful Links / Documentation (TBD)
-    * Object-Oriented Programming
-    * Learning the Java Language: Language Basics
-    * Learning the Java Language: Classes and Objects
-    * Learning the Java Language: Advanced Topics
-    * Java Language Best Practices
-    * Software Design Patterns (GoF)
-    * Java Input/Output Tutorial
-    * Java Networking
-    * Java Collections Framework
-    * Java Concurrency / Multithreading
-    * JDBC - Database Access
-    * Java Persistence
-    * Java SE 8 Features
-    * Java Servlets API
-    * Java Server Pages
-    * JSP Expression Language (EL)
-    * JSP Tag Libraries
-    * JSP Custom Tag Libraries
-    * Spring Framework: Basics
-    * Spring Framework: Data Access
-    * Spring Framework: The Web
-    * Spring Framework: Security
-    * Apache Tiles
-    * Object/Relational Mapping
-    * ORM: Hibernate Framework
-    * Hibernate Annotations
-    * Hibernate Validator
+  * [Object-Oriented Programming](https://github.com/SJC-2015/Tasks/wiki/Links:-OOP)
+  * [Learning the Java Language: Language Basics](https://github.com/SJC-2015/Tasks/wiki/Links:-Learning-Java#learning-the-java-language-language-basics)
+  * [Learning the Java Language: Classes and Objects](https://github.com/SJC-2015/Tasks/wiki/Links:-Learning-Java#learning-the-java-language-classes-and-objects)
+  * [Learning the Java Language: Advanced Topics](https://github.com/SJC-2015/Tasks/wiki/Links:-Learning-Java#learning-the-java-language-advanced-topics)
+  * [Java Language Best Practices](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Best-Practices)
+  * Software Design Patterns (GoF)
+  * Java Input/Output Tutorial
+  * Java Networking
+  * Java Collections Framework
+  * Java Concurrency / Multithreading
+  * JDBC - Database Access
+  * Java Persistence
+  * Java SE 8 Features
+  * [Java Servlets API](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Servlets-API)
+  * Java Server Pages
+  * JSP Expression Language (EL)
+  * JSP Tag Libraries
+  * JSP Custom Tag Libraries
+  * Spring Framework: Basics
+  * Spring Framework: Data Access
+  * [Spring Framework: The Web](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring---The-Web)
+  * Spring Framework: Security
+  * Apache Tiles
+  * Object/Relational Mapping
+  * ORM: Hibernate Framework
+  * Hibernate Annotations
+  * Hibernate Validator
+  * [Maven](https://github.com/SJC-2015/Tasks/wiki/Links:-Maven)
 
 ##### Code Review
   * [Java Static Analysis and Code Quality Tools](https://github.com/SJC-2015/Tasks/wiki/Code-Quality-Tools)
