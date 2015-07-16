@@ -1,4 +1,4 @@
-### Links: Spring Framework - The Web
+### Links: Spring Framework - Basics
 
 [Return to Home](https://github.com/SJC-2015/Tasks/wiki/Home)
 
