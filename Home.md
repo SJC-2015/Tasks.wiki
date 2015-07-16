@@ -39,11 +39,11 @@
   * JSP Expression Language (EL)
   * JSP Tag Libraries
   * JSP Custom Tag Libraries
-  * Spring Framework: Basics
-  * Spring Framework: Data Access
+  * [Spring Framework: Basics](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring-Basics)
+  * [Spring Framework: Data Access](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring-Data-Access)
   * [Spring Framework: The Web](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring---The-Web)
   * Spring Framework: Security
-  * Apache Tiles
+  * [Apache Tiles](https://github.com/SJC-2015/Tasks/wiki/Links:-Apache-Tiles)
   * Object/Relational Mapping
   * ORM: Hibernate Framework
   * Hibernate Annotations
