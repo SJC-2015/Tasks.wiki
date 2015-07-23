@@ -32,7 +32,7 @@
   * Java Collections Framework
   * Java Concurrency / Multithreading
   * JDBC - Database Access
-  * Java Persistence
+  * [Java Persistence](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Persistence)
   * Java SE 8 Features
   * [Java Servlets API](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Servlets-API)
   * Java Server Pages
@@ -44,9 +44,9 @@
   * [Spring Framework: The Web](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring---The-Web)
   * Spring Framework: Security
   * [Apache Tiles](https://github.com/SJC-2015/Tasks/wiki/Links:-Apache-Tiles)
-  * Object/Relational Mapping
-  * ORM: Hibernate Framework
-  * Hibernate Annotations
+  * [Object/Relational Mapping](https://github.com/SJC-2015/Tasks/wiki/Links:-ORM)
+  * [ORM: Hibernate Framework](https://github.com/SJC-2015/Tasks/wiki/Links:-Hibernate-Framework)
+  * [Hibernate Annotations](https://github.com/SJC-2015/Tasks/wiki/Links:-Hibernate-Annotations)
   * Hibernate Validator
   * [Maven](https://github.com/SJC-2015/Tasks/wiki/Links:-Maven)
 
