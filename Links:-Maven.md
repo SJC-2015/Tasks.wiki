@@ -16,3 +16,12 @@
 
 ► Spring HelloWorld Example Using Eclipse and Maven
  * http://www.programcreek.com/2014/01/spring-helloworld-example-using-eclipse-and-maven/
+
+***
+Maven: The Complete Reference
+ * http://books.sonatype.com/mvnex-book/reference
+
+Maven By Example
+ * http://books.sonatype.com/mvnref-book/reference
+
+***
