@@ -26,7 +26,7 @@
   * [Learning the Java Language: Classes and Objects](https://github.com/SJC-2015/Tasks/wiki/Links:-Learning-Java#learning-the-java-language-classes-and-objects)
   * [Learning the Java Language: Advanced Topics](https://github.com/SJC-2015/Tasks/wiki/Links:-Learning-Java#learning-the-java-language-advanced-topics)
   * [Java Language Best Practices](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Best-Practices)
-  * Software Design Patterns (GoF)
+  * [Software Design Patterns (GoF)](https://github.com/SJC-2015/Tasks/wiki/Links:-Design-Patterns)
   * Java Input/Output Tutorial
   * Java Networking
   * [Java Collections Framework](https://github.com/SJC-2015/Tasks/wiki/Links:-Collections-Framework)
