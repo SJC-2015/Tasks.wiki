@@ -8,5 +8,8 @@
 ► Basic JSP Tutorial
  * http://www.tutorialspoint.com/jsp/jsp_quick_guide.htm
 
+► Lifecycle of JSP
+ * http://www.studytonight.com/jsp/lifecycle-of-jsp.php
+
 ► JSP tutorial for beginners with examples
  * http://beginnersbook.com/jsp-tutorial-for-beginners
