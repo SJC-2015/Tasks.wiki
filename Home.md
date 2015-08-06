@@ -29,25 +29,25 @@
   * Software Design Patterns (GoF)
   * Java Input/Output Tutorial
   * Java Networking
-  * Java Collections Framework
-  * Java Concurrency / Multithreading
-  * JDBC - Database Access
+  * [Java Collections Framework](https://github.com/SJC-2015/Tasks/wiki/Links:-Collections-Framework)
+  * [Java Concurrency / Multithreading](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Concurrency)
+  * [JDBC - Database Access](https://github.com/SJC-2015/Tasks/wiki/Links:-JDBC)
   * [Java Persistence](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Persistence)
-  * Java SE 8 Features
+  * [Java SE 8 Features](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-SE-8-Features)
   * [Java Servlets API](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Servlets-API)
-  * Java Server Pages
-  * JSP Expression Language (EL)
-  * JSP Tag Libraries
-  * JSP Custom Tag Libraries
+  * [Java Server Pages](https://github.com/SJC-2015/Tasks/wiki/Links:-Java-Server-Pages)
+  * [JSP Expression Language (EL)](https://github.com/SJC-2015/Tasks/wiki/Links:-JSP-Expression-Language-(EL))
+  * [JSP Tag Libraries](https://github.com/SJC-2015/Tasks/wiki/Links:-JSP-Tag-Libraries)
+  * [JSP Custom Tag Libraries](https://github.com/SJC-2015/Tasks/wiki/Links:-JSP-Custom-Tags)
   * [Spring Framework: Basics](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring-Basics)
   * [Spring Framework: Data Access](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring-Data-Access)
   * [Spring Framework: The Web](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring---The-Web)
-  * Spring Framework: Security
+  * [Spring Framework: Security](https://github.com/SJC-2015/Tasks/wiki/Links:-Spring-Security)
   * [Apache Tiles](https://github.com/SJC-2015/Tasks/wiki/Links:-Apache-Tiles)
   * [Object/Relational Mapping](https://github.com/SJC-2015/Tasks/wiki/Links:-ORM)
   * [ORM: Hibernate Framework](https://github.com/SJC-2015/Tasks/wiki/Links:-Hibernate-Framework)
   * [Hibernate Annotations](https://github.com/SJC-2015/Tasks/wiki/Links:-Hibernate-Annotations)
-  * Hibernate Validator
+  * [Hibernate Validator](https://github.com/SJC-2015/Tasks/wiki/Links:-Hibernate-Validator)
   * [Maven](https://github.com/SJC-2015/Tasks/wiki/Links:-Maven)
 
 ##### Code Review
